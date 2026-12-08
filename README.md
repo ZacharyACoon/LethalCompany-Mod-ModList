@@ -9,6 +9,10 @@
 
 List installed mods by clicking the version number on the bottom left of the main menu.
 
+## Screenshots
+
+<img src="./screenshot.jpg" alt="Mod List" width="50%">
+
 ## Features
 
 * Main menu version number opens a "Mod List" panel.
