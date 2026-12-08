@@ -1,0 +1,10 @@
+{
+  "name": "ModList",
+  "version_number": "0.0.0",
+  "website_url": "https://github.com/ZacharyACoon/LethalCompany-Mod-ModList",
+  "description": "Click the version number on the main menu to see every loaded mod, its version, and whether it's vanilla compatible.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "ZacharyACoon-VanillaCompatible-1.0.0"
+  ]
+}
